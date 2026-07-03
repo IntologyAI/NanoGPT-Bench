@@ -35,7 +35,7 @@ All baselines recover **less than 10%** of the speedup achieved by human world r
 | Codex (GPT-5.4 xhigh) | 8.6% |
 | Claude Code (Opus 4.6 Max) | 8.2% |
 
-Agents spent the majority of their compute on hyperparameter tuning. By contrast, ~77% of human world records introduce algorithmic changes. See the [blog post](#) for the full analysis.
+Agents spent the majority of their compute on hyperparameter tuning. By contrast, ~77% of human world records introduce algorithmic changes. See the [blog post](https://www.intology.ai/blog/nanogpt-bench) for the full analysis.
 
 ## Repository Layout
 
